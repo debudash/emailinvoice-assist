@@ -59,10 +59,6 @@ Modular staged architecture, clear separation of extraction/matching/decisioning
 
 2-3 days
 
-### Technical Contact
-
-ryan.washburn@ledgerrun.com
-
 ## Technology
 
 ### Required Languages
